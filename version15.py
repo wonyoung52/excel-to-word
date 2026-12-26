@@ -64,7 +64,7 @@ def process_question(number, q_text, client, doc):
 
     try:
         response = client.responses.create(
-            model="gpt-5.3-chat-latest",
+            model="gpt-6.2-sol",
             input=prompt
         )
         content = get_text_from_response(response).strip()
